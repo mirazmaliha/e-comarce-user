@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Premium T-Shirt",
+    "des": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Non, minus.",
+    "img": "https://shabbd.com/public/storage/images/products/product_1763501335_5151.jpg",
+    "price": 450,
+    "id": 1,
+    "quantity":1
+  },
+  {
+    "name": "Premium T-Shirt",
+    "des": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Non, minus.",
+    "img": "https://shabbd.com/public/storage/images/product_thumbnail_img/thumbnail_1763120518_6777.jpg",
+    "price": 450,
+    "id": 2,
+    "quantity":1
+  },
+  {
+    "name": "Premium T-Shirt",
+    "des": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Non, minus.",
+    "img": "https://shabbd.com/public/storage/images/product_thumbnail_img/thumbnail_1763112447_4509.jpg",
+    "price": 450,
+    "id": 3,
+    "quantity":1
+  },
+  {
+    "name": "Premium T-Shirt",
+    "des": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Non, minus.",
+    "img": "https://shabbd.com/public/storage/images/product_thumbnail_img/thumbnail_1763401157_6884.jpg",
+    "price": 450,
+    "id": 4,
+    "quantity":1
+  },
+  {
+    "name": "Premium T-Shirt",
+    "des": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Non, minus.",
+    "img": "https://shabbd.com/public/storage/images/product_thumbnail_img/thumbnail_1763401776_1700.jpg",
+    "price": 450,
+    "id": 5,
+    "quantity":1
+  },
+  {
+    "name": "Premium T-Shirt",
+    "des": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Non, minus.",
+    "img": "https://shabbd.com/public/storage/images/product_thumbnail_img/thumbnail_1763401254_5129.jpg",
+    "price": 450,
+    "id": 6,
+    "quantity":1
+  }
+]
